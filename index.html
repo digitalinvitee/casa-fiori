@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Casa Fiori | Menu Evening</title>
+  <meta name="description" content="Casa Fiori — ახალი მენიუს დახურული საღამო. 27 სექტემბერი, 19:30, Tbilisi." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Sans+Georgian:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <header class="topbar" aria-label="Website controls">
+    <a class="brand-mark" href="#home" aria-label="Casa Fiori">Casa Fiori</a>
+
+    <div class="top-actions">
+      <div class="lang-switch" aria-label="Language switcher">
+        <button class="lang-btn active" type="button" data-lang="ka">ქარ</button>
+        <button class="lang-btn" type="button" data-lang="it">ITA</button>
+      </div>
+
+      <button class="sound-btn" id="soundBtn" type="button" aria-label="Toggle music">
+        <span class="sound-label" data-ka="მუსიკა" data-it="musica">მუსიკა</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content reveal">
+        <div class="ornament" aria-hidden="true">
+          <span class="ornament-dot"></span>
+        </div>
+
+        <p class="eyebrow"
+           data-ka="დახურული საღამო"
+           data-it="Serata privata">
+          დახურული საღამო
+        </p>
+
+        <h1>Casa Fiori</h1>
+
+        <p class="hero-subtitle"
+           data-ka="ახალი მენიუ · იტალიური განწყობა"
+           data-it="Nuovo menu · atmosfera italiana">
+          ახალი მენიუ · იტალიური განწყობა
+        </p>
+
+        <div class="hero-meta" role="list">
+          <span role="listitem" data-ka="27 სექტემბერი" data-it="27 settembre">27 სექტემბერი</span>
+          <span role="listitem">19:30</span>
+          <span role="listitem">Tbilisi</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue"
+         href="#invitation"
+         data-ka="მოწვევა"
+         data-it="invito">
+        მოწვევა
+      </a>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+    <!-- INVITATION -->
+    <section class="intro-section" id="invitation">
+      <div class="intro-text reveal">
+        <p class="eyebrow"
+           data-ka="მოწვევა"
+           data-it="Invito">
+          მოწვევა
+        </p>
+
+        <h2
+          data-ka="ახალი გემოები Casa Fiori-ში."
+          data-it="Nuovi sapori da Casa Fiori.">
+          ახალი გემოები Casa Fiori-ში.
+        </h2>
+
+        <p
+          data-ka="გიწვევთ მშვიდ, დახვეწილ საღამოზე — ახალი მენიუს, ღვინისა და მუსიკის თანხლებით."
+          data-it="Ti invitiamo a una serata elegante — con nuovo menu, vino e musica.">
+          გიწვევთ მშვიდ, დახვეწილ საღამოზე — ახალი მენიუს, ღვინისა და მუსიკის თანხლებით.
+        </p>
+      </div>
+
+      <div class="intro-visual reveal reveal-delay-1" aria-hidden="true">
+        <div class="photo-frame"></div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section" id="quote">
+      <div class="quote-card reveal">
+        <div class="ornament" aria-hidden="true">
+          <span class="ornament-dot"></span>
+        </div>
+
+        <p
+          data-ka="საღამო გემოსთვის, საუბრისთვის და იმ განწყობისთვის, რომელიც დიდხანს რჩება."
+          data-it="Una serata per il gusto, la conversazione e un’atmosfera che resta.">
+          საღამო გემოსთვის, საუბრისთვის და იმ განწყობისთვის, რომელიც დიდხანს რჩება.
+        </p>
+
+        <div class="ornament ornament-bottom" aria-hidden="true">
+          <span class="ornament-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section class="program-section" id="program">
+      <div class="program-copy reveal">
+        <p class="eyebrow"
+           data-ka="პროგრამა"
+           data-it="Programma">
+          პროგრამა
+        </p>
+
+        <h2
+          data-ka="საღამოს რიტმი."
+          data-it="Il ritmo della serata.">
+          საღამოს რიტმი.
+        </h2>
+
+        <p
+          data-ka="მოკლე, მშვიდი და გემოვნებით დაგეგმილი შეხვედრა."
+          data-it="Un incontro breve, calmo e curato.">
+          მოკლე, მშვიდი და გემოვნებით დაგეგმილი შეხვედრა.
+        </p>
+      </div>
+
+      <div class="program-list reveal reveal-delay-1">
+        <article>
+          <time>19:30</time>
+          <div>
+            <h3 data-ka="Aperitivo" data-it="Aperitivo">Aperitivo</h3>
+            <p data-ka="პირველი ჭიქა და სტუმრების მიღება." data-it="Il primo calice e l’accoglienza.">
+              პირველი ჭიქა და სტუმრების მიღება.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>20:00</time>
+          <div>
+            <h3 data-ka="New Menu" data-it="Nuovo menu">New Menu</h3>
+            <p data-ka="ახალი კერძების პრეზენტაცია." data-it="Presentazione dei nuovi piatti.">
+              ახალი კერძების პრეზენტაცია.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>21:00</time>
+          <div>
+            <h3 data-ka="Dinner" data-it="Cena">Dinner</h3>
+            <p data-ka="ვახშამი, ღვინო და მშვიდი მუსიკა." data-it="Cena, vino e musica leggera.">
+              ვახშამი, ღვინო და მშვიდი მუსიკა.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>22:30</time>
+          <div>
+            <h3 data-ka="Dolce" data-it="Dolce">Dolce</h3>
+            <p data-ka="დესერტი და საღამოს რბილი დასასრული." data-it="Dolce e una chiusura morbida.">
+              დესერტი და საღამოს რბილი დასასრული.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+      <div class="menu-image reveal" aria-hidden="true"></div>
+
+      <div class="menu-content reveal reveal-delay-1">
+        <p class="eyebrow"
+           data-ka="მენიუ"
+           data-it="Menu">
+          მენიუ
+        </p>
+
+        <h2
+          data-ka="Seasonal Italian."
+          data-it="Italiano stagionale.">
+          Seasonal Italian.
+        </h2>
+
+        <p
+          data-ka="სეზონური ინგრედიენტები, მსუბუქი ტექსტურები და Casa Fiori-ს ახალი გემო."
+          data-it="Ingredienti stagionali, texture leggere e il nuovo gusto di Casa Fiori.">
+          სეზონური ინგრედიენტები, მსუბუქი ტექსტურები და Casa Fiori-ს ახალი გემო.
+        </p>
+
+        <div class="dish-lines" role="list">
+          <span role="listitem" data-ka="Aperitivo · Antipasti" data-it="Aperitivo · Antipasti">
+            Aperitivo · Antipasti
+          </span>
+          <span role="listitem" data-ka="Pasta Fresca" data-it="Pasta Fresca">
+            Pasta Fresca
+          </span>
+          <span role="listitem" data-ka="Wine Pairing" data-it="Abbinamento vini">
+            Wine Pairing
+          </span>
+          <span role="listitem" data-ka="Dolce" data-it="Dolce">
+            Dolce
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="details-section" id="details">
+      <div class="details-card reveal">
+        <div class="ornament" aria-hidden="true">
+          <span class="ornament-dot"></span>
+        </div>
+
+        <p class="eyebrow"
+           data-ka="დეტალები"
+           data-it="Dettagli">
+          დეტალები
+        </p>
+
+        <h2
+          data-ka="Casa Fiori Evening"
+          data-it="Serata Casa Fiori">
+          Casa Fiori Evening
+        </h2>
+
+        <div class="details-grid">
+          <div>
+            <span data-ka="თარიღი" data-it="Data">თარიღი</span>
+            <strong data-ka="27 სექტემბერი, 2026" data-it="27 settembre 2026">
+              27 სექტემბერი, 2026
+            </strong>
+          </div>
+
+          <div>
+            <span data-ka="დრო" data-it="Ora">დრო</span>
+            <strong>19:30</strong>
+          </div>
+
+          <div>
+            <span data-ka="ლოკაცია" data-it="Luogo">ლოკაცია</span>
+            <strong>Casa Fiori · Tbilisi</strong>
+          </div>
+
+          <div>
+            <span data-ka="Dress Code" data-it="Dress Code">Dress Code</span>
+            <strong data-ka="Soft elegant" data-it="Soft elegant">
+              Soft elegant
+            </strong>
+          </div>
+        </div>
+
+        <div class="details-actions">
+          <a href="https://www.instagram.com/casafiorirestaurant/"
+             target="_blank"
+             rel="noopener"
+             data-ka="Instagram"
+             data-it="Instagram">
+            Instagram
+          </a>
+
+          <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Casa%20Fiori%20Evening&dates=20260927T153000Z/20260927T190000Z&details=Casa%20Fiori%20new%20menu%20evening.&location=Casa%20Fiori%2C%20Tbilisi"
+             target="_blank"
+             rel="noopener"
+             data-ka="Calendar-ში შენახვა"
+             data-it="Aggiungi al calendar">
+            Calendar-ში შენახვა
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="closing-section" id="rsvp">
+      <div class="closing-content reveal">
+        <div class="ornament" aria-hidden="true">
+          <span class="ornament-dot"></span>
+        </div>
+
+        <p class="eyebrow"
+           data-ka="RSVP"
+           data-it="RSVP">
+          RSVP
+        </p>
+
+        <h2
+          data-ka="დაგვიდასტურეთ."
+          data-it="Conferma la presenza.">
+          დაგვიდასტურეთ.
+        </h2>
+
+        <p
+          data-ka="გთხოვთ, შეავსოთ ფორმა 20 სექტემბრამდე."
+          data-it="Ti chiediamo di confermare entro il 20 settembre.">
+          გთხოვთ, შეავსოთ ფორმა 20 სექტემბრამდე.
+        </p>
+
+        <form id="rsvpForm" novalidate>
+          <input type="text" name="name" placeholder="სახელი / Nome" required autocomplete="name" />
+
+          <input type="tel" name="phone" placeholder="ტელეფონი / Telefono" required autocomplete="tel" />
+
+          <select name="response" required>
+            <option value="" data-ka="პასუხი" data-it="Risposta">პასუხი</option>
+            <option value="yes" data-ka="მოვალ" data-it="Parteciperò">მოვალ</option>
+            <option value="no" data-ka="ვერ მოვალ" data-it="Non potrò">ვერ მოვალ</option>
+          </select>
+
+          <textarea name="message" rows="3" placeholder="შეტყობინება / Messaggio"></textarea>
+
+          <button type="submit" data-ka="დადასტურება" data-it="Conferma">
+            დადასტურება
+          </button>
+        </form>
+
+        <p class="success"
+           id="successMsg"
+           data-ka="მადლობა. თქვენი პასუხი მიღებულია."
+           data-it="Grazie. La tua risposta è stata ricevuta.">
+          მადლობა. თქვენი პასუხი მიღებულია.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Created by
+      <a href="https://digitalinvitee.github.io/invite-website/" target="_blank" rel="noopener">
+        INVITÉ
+      </a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
